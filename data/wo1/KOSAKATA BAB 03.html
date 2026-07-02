@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>HSK 2 Bab 3 - Flashcard & Kuis Interaktif (90 Kosakata)</title>
+    <title>HSK 2 Bab 03 – 我想去西安旅游 | Flashcard & Kuis</title>
     <style>
         * {
             margin: 0;
@@ -13,7 +13,7 @@
         }
 
         body {
-            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #8b5cf6 100%);
+            background: linear-gradient(135deg, #064e3b 0%, #059669 50%, #34d399 100%);
             font-family: 'Arial', 'Segoe UI', sans-serif;
             min-height: 100vh;
             padding: 20px;
@@ -36,7 +36,7 @@
         }
         h1 {
             font-size: 2.2rem;
-            background: linear-gradient(120deg, #b45309, #d97706);
+            background: linear-gradient(120deg, #065f46, #059669);
             background-clip: text;
             -webkit-background-clip: text;
             color: transparent;
@@ -44,9 +44,9 @@
         }
         .watermark {
             font-size: 0.9rem;
-            color: #d97706;
+            color: #065f46;
             font-weight: bold;
-            background: #fef3c7;
+            background: #d1fae5;
             display: inline-block;
             padding: 4px 18px;
             border-radius: 40px;
@@ -59,11 +59,11 @@
             gap: 20px;
             justify-content: center;
             margin-bottom: 25px;
-            border-bottom: 3px solid #ffd966;
+            border-bottom: 3px solid #6ee7b7;
             padding-bottom: 8px;
         }
         .tab-btn {
-            background: #ffe8cc;
+            background: #d1fae5;
             border: none;
             font-size: 1.3rem;
             font-weight: bold;
@@ -71,14 +71,14 @@
             border-radius: 60px;
             cursor: pointer;
             transition: 0.2s;
-            color: #5e3a1c;
+            color: #064e3b;
             font-family: 'Arial', sans-serif;
             box-shadow: 0 3px 6px rgba(0,0,0,0.1);
         }
         .tab-btn.active {
-            background: #f59e0b;
+            background: #059669;
             color: white;
-            box-shadow: 0 6px 12px rgba(245,158,11,0.3);
+            box-shadow: 0 6px 12px rgba(5,150,105,0.3);
         }
         .tab-content {
             display: none;
@@ -92,7 +92,6 @@
             to { opacity: 1; transform: translateY(0);}
         }
 
-        /* FLASHCARD */
         .flashcard-area {
             display: flex;
             flex-direction: column;
@@ -109,14 +108,14 @@
             margin: 20px auto;
             cursor: pointer;
             transition: 0.2s;
-            border: 3px solid #fcd34d;
+            border: 3px solid #6ee7b7;
         }
-        .card:hover { transform: scale(1.02); background: #fff5e6; }
+        .card:hover { transform: scale(1.02); background: #f0fdf4; }
         .card-hanzi {
             font-family: 'Simsun', '宋体', 'Times New Roman', serif;
             font-size: 5rem;
             font-weight: 800;
-            color: #b45309;
+            color: #065f46;
             letter-spacing: 4px;
             margin-bottom: 20px;
             word-break: break-word;
@@ -131,11 +130,11 @@
         .card-arti {
             font-family: 'Arial', sans-serif;
             font-size: 1.5rem;
-            background: #eef2ff;
+            background: #d1fae5;
             display: inline-block;
             padding: 8px 22px;
             border-radius: 50px;
-            color: #1e293b;
+            color: #064e3b;
         }
         .info-text {
             font-family: 'Arial', sans-serif;
@@ -151,7 +150,7 @@
             margin: 15px 0;
         }
         button {
-            background: #ffb347;
+            background: #34d399;
             border: none;
             padding: 10px 22px;
             font-size: 1.1rem;
@@ -161,11 +160,11 @@
             font-family: 'Arial', sans-serif;
             transition: 0.1s;
             color: white;
-            box-shadow: 0 4px 0 #c47d2e;
+            box-shadow: 0 4px 0 #047857;
         }
         button:active {
             transform: translateY(2px);
-            box-shadow: 0 1px 0 #c47d2e;
+            box-shadow: 0 1px 0 #047857;
         }
         .shuffle-btn { background: #3b82f6; box-shadow: 0 4px 0 #1e40af; }
         .checklist-btn { background: #10b981; box-shadow: 0 4px 0 #047857; }
@@ -177,12 +176,13 @@
             flex-wrap: wrap;
         }
         .mark-info {
-            background: #fde68a;
+            background: #a7f3d0;
             padding: 6px 18px;
             border-radius: 40px;
             font-family: 'Arial', sans-serif;
             font-weight: bold;
             font-size: 0.9rem;
+            color: #064e3b;
         }
         .counter {
             font-family: 'Arial', sans-serif;
@@ -193,10 +193,9 @@
             display: inline-block;
         }
 
-        /* KUIS */
         .quiz-area { text-align: center; }
         .timer-bar {
-            background: #fef9e3;
+            background: #ecfdf5;
             padding: 10px 20px;
             border-radius: 60px;
             display: flex;
@@ -206,33 +205,33 @@
             flex-wrap: wrap;
             margin-bottom: 20px;
         }
-        .timer-label { font-weight: bold; background: #facc15; padding: 5px 15px; border-radius: 40px; }
+        .timer-label { font-weight: bold; background: #6ee7b7; padding: 5px 15px; border-radius: 40px; color: #064e3b; }
         .progress-container { flex: 2; background-color: #e2e8f0; border-radius: 30px; height: 18px; overflow: hidden; }
         .time-progress { width: 100%; height: 100%; background: linear-gradient(90deg, #10b981, #34d399); border-radius: 30px; transition: width 0.1s linear; }
         .time-warning { background: linear-gradient(90deg, #ef4444, #f97316); }
         .timer-digit { font-family: monospace; font-size: 1.6rem; font-weight: 800; background: #0f172a; color: #fef9c3; padding: 4px 18px; border-radius: 50px; min-width: 100px; }
-        .quiz-question { background: #fffbeb; border-radius: 70px; padding: 25px; margin: 15px 0; box-shadow: 0 10px 15px rgba(0,0,0,0.1); }
-        .quiz-arti { font-family: 'Arial', sans-serif; font-size: 2rem; font-weight: bold; color: #7b341e; background: #fed7aa; display: inline-block; padding: 10px 30px; border-radius: 60px; }
+        .quiz-question { background: #ecfdf5; border-radius: 70px; padding: 25px; margin: 15px 0; box-shadow: 0 10px 15px rgba(0,0,0,0.1); }
+        .quiz-arti { font-family: 'Arial', sans-serif; font-size: 2rem; font-weight: bold; color: #064e3b; background: #a7f3d0; display: inline-block; padding: 10px 30px; border-radius: 60px; }
         .options-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 18px; margin: 25px 0; }
         .quiz-option {
             font-family: 'Simsun', '宋体', serif;
             font-size: 1.5rem;
             font-weight: bold;
-            background: linear-gradient(145deg, #fef9e3, #fff2df);
-            border: 3px solid #fbbf24;
+            background: linear-gradient(145deg, #ecfdf5, #d1fae5);
+            border: 3px solid #34d399;
             border-radius: 70px;
             padding: 14px 8px;
             cursor: pointer;
             transition: 0.1s;
             text-align: center;
-            color: #3b2b1f;
-            box-shadow: 0 5px 0 #eab308;
+            color: #064e3b;
+            box-shadow: 0 5px 0 #059669;
         }
-        .quiz-option:hover:not(:disabled) { transform: translateY(-2px); background: #fff0cc; }
-        .quiz-option:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 2px 0 #eab308; }
+        .quiz-option:hover:not(:disabled) { transform: translateY(-2px); background: #a7f3d0; }
+        .quiz-option:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 2px 0 #059669; }
         .disabled-opt { opacity: 0.6; cursor: not-allowed; }
         .feedback { font-family: 'Arial', sans-serif; font-size: 1.2rem; padding: 12px; border-radius: 50px; margin: 15px 0; background: #f1f5f9; font-weight: bold; }
-        .score-area { font-family: 'Arial', sans-serif; font-size: 1.2rem; background: #facc15; display: inline-block; padding: 6px 22px; border-radius: 40px; margin-bottom: 12px; }
+        .score-area { font-family: 'Arial', sans-serif; font-size: 1.2rem; background: #6ee7b7; display: inline-block; padding: 6px 22px; border-radius: 40px; margin-bottom: 12px; color: #064e3b; }
         .quiz-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
         .next-quiz { background: #10b981; box-shadow: 0 4px 0 #047857; }
         .reset-quiz { background: #ef4444; box-shadow: 0 4px 0 #b91c1c; }
@@ -250,8 +249,8 @@
 <body>
 <div class="app-container">
     <div class="title-section">
-        <h1>📚 HSK 2 Bab 3 – 我想去西安旅游</h1>
-        <div class="watermark">lcn palembang-08994477998</div>
+        <h1>✈️ HSK 2 Bab 03 – 我想去西安旅游</h1>
+        <div class="watermark">Berdasarkan TB & WB Lesson 03 | Flashcard + Kuis</div>
     </div>
 
     <div class="tabs">
@@ -259,7 +258,7 @@
         <button class="tab-btn" data-tab="quiz">🎯 KUIS HANZI 🎯</button>
     </div>
 
-    <!-- FLASHCARD TAB -->
+    <!-- FLASHCARD -->
     <div id="flashcardTab" class="tab-content active">
         <div class="flashcard-area">
             <div class="card" id="flashcardCard">
@@ -278,15 +277,15 @@
             </div>
             <div class="review-badge">
                 <span class="mark-info" id="markedCountBadge">📌 Tertandai: 0</span>
-                <span class="counter" id="flashCounter">Kartu 1 / 90</span>
+                <span class="counter" id="flashCounter">Kartu 1 / 60</span>
             </div>
         </div>
     </div>
 
-    <!-- KUIS TAB -->
+    <!-- KUIS -->
     <div id="quizTab" class="tab-content">
         <div class="quiz-area">
-            <div class="score-area">🏆 SKOR: <span id="quizScore">0</span> / <span id="totalQuizCount">90</span></div>
+            <div class="score-area">🏆 SKOR: <span id="quizScore">0</span> / <span id="totalQuizCount">60</span></div>
             <div class="timer-bar">
                 <span class="timer-label">⏱ WAKTU</span>
                 <div class="progress-container">
@@ -310,101 +309,166 @@
 </div>
 
 <script>
-    // ======================= DATA KOSAKATA (90 item dari file) =======================
+    // ======================= KOSAKATA BAB 03 =======================
+    // Diambil dari file KOSAKATA BAB 03.txt
     const vocabulary = [
-        { hanzi: "回来", pinyin: "huílai", arti: "kembali (ke sini)" },
-        { hanzi: "这么", pinyin: "zhème", arti: "begitu / seperti ini" },
-        { hanzi: "完", pinyin: "wán", arti: "selesai" },
-        { hanzi: "做好", pinyin: "zuò hǎo", arti: "selesai membuat/mengerjakan" },
-        { hanzi: "休息", pinyin: "xiūxi", arti: "istirahat" },
-        { hanzi: "一下", pinyin: "yīxià", arti: "sebentar (penanda tindakan singkat)" },
-        { hanzi: "杯", pinyin: "bēi", arti: "gelas / cangkir" },
-        { hanzi: "水", pinyin: "shuǐ", arti: "air" },
-        { hanzi: "做", pinyin: "zuò", arti: "membuat; mengerjakan" },
-        { hanzi: "穿", pinyin: "chuān", arti: "memakai (pakaian)" },
-        { hanzi: "对", pinyin: "duì", arti: "benar/terhadap" },
-        { hanzi: "看懂", pinyin: "kàn dǒng", arti: "mengerti setelah membaca" },
-        { hanzi: "旅游", pinyin: "lǚyóu", arti: "berwisata" },
-        { hanzi: "想好", pinyin: "xiǎng hǎo", arti: "sudah memutuskan/sudah memikirkan" },
-        { hanzi: "买票", pinyin: "mǎi piào", arti: "membeli tiket" },
-        { hanzi: "想一想", pinyin: "xiǎng yī xiǎng", arti: "berpikir sejenak" },
-        { hanzi: "问问", pinyin: "wèn wen", arti: "bertanya (sebentar)" },
-        { hanzi: "介绍一下", pinyin: "jièshào yīxià", arti: "memperkenalkan sebentar" },
-        { hanzi: "听听", pinyin: "tīng tīng", arti: "mendengarkan sebentar" },
-        { hanzi: "对了", pinyin: "duì le", arti: "omong-omong (ingat sesuatu)" },
-        { hanzi: "洗", pinyin: "xǐ", arti: "mencuci" },
-        { hanzi: "拿", pinyin: "ná", arti: "mengambil" },
-        { hanzi: "送", pinyin: "sòng", arti: "mengantar; memberi" },
-        { hanzi: "回去", pinyin: "huíqù", arti: "kembali (ke sana)" },
-        { hanzi: "每", pinyin: "měi", arti: "setiap" },
-        { hanzi: "累", pinyin: "lèi", arti: "lelah" },
-        { hanzi: "开车", pinyin: "kāi chē", arti: "mengemudi" },
-        { hanzi: "孩子", pinyin: "háizi", arti: "anak" },
+        // Kata Benda
+        { hanzi: "工作", pinyin: "gōngzuò", arti: "pekerjaan" },
         { hanzi: "医院", pinyin: "yīyuàn", arti: "rumah sakit" },
-        { hanzi: "电话", pinyin: "diànhuà", arti: "telepon" },
-        { hanzi: "觉得", pinyin: "juéde", arti: "merasa; berpendapat" },
-        { hanzi: "月", pinyin: "yuè", arti: "bulan" },
-        { hanzi: "天", pinyin: "tiān", arti: "hari" },
-        { hanzi: "真", pinyin: "zhēn", arti: "sungguh; sangat" },
-        { hanzi: "让", pinyin: "ràng", arti: "membiarkan; menyuruh" },
-        { hanzi: "帮忙", pinyin: "bāngmáng", arti: "membantu" },
-        { hanzi: "下班", pinyin: "xiàbān", arti: "pulang kerja" },
-        { hanzi: "吃饭", pinyin: "chī fàn", arti: "makan" },
-        { hanzi: "喝水", pinyin: "hē shuǐ", arti: "minum air" },
-        { hanzi: "工作", pinyin: "gōngzuò", arti: "pekerjaan; bekerja" },
-        { hanzi: "时间", pinyin: "shíjiān", arti: "waktu" },
-        { hanzi: "问题", pinyin: "wèntí", arti: "masalah; pertanyaan" },
-        { hanzi: "一起", pinyin: "yīqǐ", arti: "bersama-sama" },
-        { hanzi: "为什么", pinyin: "wèi shénme", arti: "mengapa" },
-        { hanzi: "休息休息", pinyin: "xiūxi xiūxi", arti: "istirahat sejenak (verb reduplikasi)" },
-        { hanzi: "看了看", pinyin: "kàn le kàn", arti: "telah melihat sebentar" },
-        { hanzi: "帮了帮忙", pinyin: "bāng le bāngmáng", arti: "telah membantu sebentar" },
-        { hanzi: "休息了一下", pinyin: "xiūxi le yīxià", arti: "telah istirahat sebentar" },
-        { hanzi: "写写字", pinyin: "xiě xiě zì", arti: "menulis karakter sebentar" },
-        { hanzi: "看书", pinyin: "kàn shū", arti: "membaca buku" },
-        { hanzi: "送完", pinyin: "sòng wán", arti: "selesai mengantar" },
-        { hanzi: "回家", pinyin: "huí jiā", arti: "pulang ke rumah" },
-        { hanzi: "上班", pinyin: "shàng bān", arti: "pergi bekerja" },
-        { hanzi: "累不累", pinyin: "lèi bu lèi", arti: "lelah atau tidak" },
-        { hanzi: "还没", pinyin: "hái méi", arti: "masih belum" },
-        { hanzi: "饭菜", pinyin: "fàn cài", arti: "makanan (nasi dan lauk)" },
-        { hanzi: "已经", pinyin: "yǐjīng", arti: "sudah" },
-        { hanzi: "可以", pinyin: "kěyǐ", arti: "bisa; boleh" },
-        { hanzi: "看看", pinyin: "kàn kan", arti: "melihat-lihat" },
-        { hanzi: "想想", pinyin: "xiǎng xiang", arti: "memikir-mikir" },
-        { hanzi: "帮帮忙", pinyin: "bāng bāng máng", arti: "tolong bantu sebentar" },
-        { hanzi: "介绍介绍", pinyin: "jièshào jièshào", arti: "memperkenalkan (sebentar)" },
-        { hanzi: "听听", pinyin: "tīng ting", arti: "mendengarkan sebentar" },
-        { hanzi: "等等", pinyin: "děng děng", arti: "tunggu sebentar" },
-        { hanzi: "坐公交车", pinyin: "zuò gōngjiāochē", arti: "naik bus" },
-        { hanzi: "踢足球", pinyin: "tī zúqiú", arti: "main sepak bola" },
-        { hanzi: "打篮球", pinyin: "dǎ lánqiú", arti: "main basket" },
-        { hanzi: "跳舞", pinyin: "tiàowǔ", arti: "menari" },
-        { hanzi: "小学生", pinyin: "xiǎoxuéshēng", arti: "murid SD" },
+        { hanzi: "学校", pinyin: "xuéxiào", arti: "sekolah" },
+        { hanzi: "孩子", pinyin: "háizi", arti: "anak" },
+        { hanzi: "苹果", pinyin: "píngguǒ", arti: "apel" },
+        { hanzi: "水", pinyin: "shuǐ", arti: "air" },
+        { hanzi: "饭", pinyin: "fàn", arti: "nasi / makanan" },
+        { hanzi: "菜", pinyin: "cài", arti: "masakan / sayur" },
+        { hanzi: "票", pinyin: "piào", arti: "tiket" },
+        { hanzi: "书", pinyin: "shū", arti: "buku" },
+        { hanzi: "教室", pinyin: "jiàoshì", arti: "ruang kelas" },
+        { hanzi: "书店", pinyin: "shūdiàn", arti: "toko buku" },
+        { hanzi: "超市", pinyin: "chāoshì", arti: "supermarket" },
+        { hanzi: "饭店", pinyin: "fàndiàn", arti: "restoran" },
+        { hanzi: "鸡蛋", pinyin: "jīdàn", arti: "telur" },
+        { hanzi: "包子", pinyin: "bāozi", arti: "bakpao" },
+        { hanzi: "面包", pinyin: "miànbāo", arti: "roti" },
+        { hanzi: "椅子", pinyin: "yǐzi", arti: "kursi" },
+        { hanzi: "桌子", pinyin: "zhuōzi", arti: "meja" },
+        { hanzi: "手", pinyin: "shǒu", arti: "tangan" },
         { hanzi: "朋友", pinyin: "péngyou", arti: "teman" },
-        { hanzi: "火车", pinyin: "huǒchē", arti: "kereta api" },
-        { hanzi: "接", pinyin: "jiē", arti: "menjemput/menerima" },
-        { hanzi: "打电话", pinyin: "dǎ diànhuà", arti: "menelepon" },
-        { hanzi: "聊聊天", pinyin: "liáo liáo tiān", arti: "mengobrol" },
-        { hanzi: "第几次", pinyin: "dì jǐ cì", arti: "ke berapa kalinya" },
-        { hanzi: "目的", pinyin: "mùdì", arti: "tujuan" },
-        { hanzi: "方式", pinyin: "fāngshì", arti: "cara" },
-        { hanzi: "调查表", pinyin: "diàochábiǎo", arti: "formulir survei" },
-        { hanzi: "洗手", pinyin: "xǐ shǒu", arti: "cuci tangan" },
-        { hanzi: "洗完", pinyin: "xǐ wán", arti: "selesai mencuci" },
-        { hanzi: "做好饭", pinyin: "zuò hǎo fàn", arti: "selesai memasak" },
-        { hanzi: "回来晚", pinyin: "huílai wǎn", arti: "kembali terlambat" },
-        { hanzi: "没做完", pinyin: "méi zuò wán", arti: "belum selesai mengerjakan" },
-        { hanzi: "想好了", pinyin: "xiǎng hǎo le", arti: "sudah memutuskan" },
-        { hanzi: "送孩子", pinyin: "sòng háizi", arti: "mengantar anak" },
-        { hanzi: "回去上班", pinyin: "huíqù shàngbān", arti: "kembali bekerja" },
-        { hanzi: "真累", pinyin: "zhēn lèi", arti: "sangat lelah" },
-        { hanzi: "休息一下", pinyin: "xiūxi yīxià", arti: "istirahat sebentar" },
-        { hanzi: "吃苹果", pinyin: "chī píngguǒ", arti: "makan apel" }
+        { hanzi: "老师", pinyin: "lǎoshī", arti: "guru" },
+        { hanzi: "学生", pinyin: "xuéshēng", arti: "murid / mahasiswa" },
+        { hanzi: "意思", pinyin: "yìsi", arti: "arti / makna" },
+        { hanzi: "字", pinyin: "zì", arti: "aksara / huruf" },
+        { hanzi: "西安", pinyin: "Xī'ān", arti: "Xi'an (kota)" },
+        { hanzi: "北京", pinyin: "Běijīng", arti: "Beijing" },
+        { hanzi: "上海", pinyin: "Shànghǎi", arti: "Shanghai" },
+        { hanzi: "书桌", pinyin: "shūzhuō", arti: "meja belajar" },
+        // Kata Kerja (termasuk hasil komplement)
+        { hanzi: "回来", pinyin: "huílái", arti: "kembali (ke sini)" },
+        { hanzi: "回去", pinyin: "huíqù", arti: "kembali (ke sana)" },
+        { hanzi: "送", pinyin: "sòng", arti: "mengantar / memberi" },
+        { hanzi: "做完", pinyin: "zuòwán", arti: "selesai mengerjakan" },
+        { hanzi: "做好", pinyin: "zuòhǎo", arti: "selesai membuat / siap" },
+        { hanzi: "吃完", pinyin: "chīwán", arti: "habis dimakan" },
+        { hanzi: "写好", pinyin: "xiěhǎo", arti: "selesai menulis" },
+        { hanzi: "看完", pinyin: "kànwán", arti: "selesai membaca/menonton" },
+        { hanzi: "听懂", pinyin: "tīngdǒng", arti: "mengerti (setelah mendengar)" },
+        { hanzi: "看懂", pinyin: "kàndǒng", arti: "mengerti (setelah membaca)" },
+        { hanzi: "学会", pinyin: "xuéhuì", arti: "berhasil belajar / menguasai" },
+        { hanzi: "记住", pinyin: "jìzhù", arti: "berhasil mengingat" },
+        { hanzi: "找到", pinyin: "zhǎodào", arti: "berhasil menemukan" },
+        { hanzi: "迟到", pinyin: "chídào", arti: "terlambat datang" },
+        { hanzi: "下班", pinyin: "xiàbān", arti: "pulang kerja" },
+        { hanzi: "上班", pinyin: "shàngbān", arti: "pergi bekerja" },
+        { hanzi: "开车", pinyin: "kāichē", arti: "menyetir" },
+        { hanzi: "休息", pinyin: "xiūxi", arti: "istirahat" },
+        { hanzi: "旅游", pinyin: "lǚyóu", arti: "berwisata" },
+        { hanzi: "介绍", pinyin: "jièshào", arti: "memperkenalkan" },
+        { hanzi: "帮忙", pinyin: "bāngmáng", arti: "membantu" },
+        { hanzi: "洗手", pinyin: "xǐshǒu", arti: "cuci tangan" },
+        { hanzi: "洗车", pinyin: "xǐchē", arti: "cuci mobil" },
+        { hanzi: "喝水", pinyin: "hē shuǐ", arti: "minum air" },
+        { hanzi: "吃饭", pinyin: "chīfàn", arti: "makan" },
+        { hanzi: "想好", pinyin: "xiǎng hǎo", arti: "sudah memutuskan / yakin" },
+        // Kata Kerja Reduplikasi
+        { hanzi: "想想", pinyin: "xiǎng xiǎng", arti: "berpikir sebentar" },
+        { hanzi: "想一想", pinyin: "xiǎng yī xiǎng", arti: "berpikir sebentar" },
+        { hanzi: "看看", pinyin: "kàn kan", arti: "lihat-lihat sebentar" },
+        { hanzi: "看一看", pinyin: "kàn yī kàn", arti: "lihat-lihat sebentar" },
+        { hanzi: "问问", pinyin: "wèn wen", arti: "tanya-tanya sebentar" },
+        { hanzi: "问一问", pinyin: "wèn yī wèn", arti: "tanya-tanya sebentar" },
+        { hanzi: "休息休息", pinyin: "xiūxi xiūxi", arti: "istirahat sebentar" },
+        { hanzi: "帮帮忙", pinyin: "bāng bang máng", arti: "tolong sedikit / bantu-bantu" },
+        { hanzi: "看了看", pinyin: "kàn le kàn", arti: "sudah melihat-lihat sebentar" },
+        { hanzi: "休息了一下", pinyin: "xiūxi le yīxià", arti: "sudah istirahat sebentar" },
+        { hanzi: "帮了帮忙", pinyin: "bāng le bang máng", arti: "sudah membantu sedikit" },
+        // Kata Sifat
+        { hanzi: "累", pinyin: "lèi", arti: "lelah" },
+        { hanzi: "忙", pinyin: "máng", arti: "sibuk" },
+        { hanzi: "多", pinyin: "duō", arti: "banyak" },
+        { hanzi: "少", pinyin: "shǎo", arti: "sedikit" },
+        { hanzi: "贵", pinyin: "guì", arti: "mahal" },
+        { hanzi: "便宜", pinyin: "piányi", arti: "murah" },
+        { hanzi: "好吃", pinyin: "hǎochī", arti: "enak (makanan)" },
+        { hanzi: "好看", pinyin: "hǎokàn", arti: "bagus (dipandang)" },
+        { hanzi: "不错", pinyin: "búcuò", arti: "lumayan / tidak buruk" },
+        { hanzi: "热", pinyin: "rè", arti: "panas" },
+        { hanzi: "冷", pinyin: "lěng", arti: "dingin" },
+        { hanzi: "快", pinyin: "kuài", arti: "cepat" },
+        { hanzi: "慢", pinyin: "màn", arti: "lambat" },
+        { hanzi: "大", pinyin: "dà", arti: "besar" },
+        { hanzi: "小", pinyin: "xiǎo", arti: "kecil" },
+        // Kata Keterangan & Partikel
+        { hanzi: "这么", pinyin: "zhème", arti: "begini / begitu (penekanan)" },
+        { hanzi: "那么", pinyin: "nàme", arti: "begitu / sangat (penekanan)" },
+        { hanzi: "每", pinyin: "měi", arti: "setiap" },
+        { hanzi: "已经", pinyin: "yǐjīng", arti: "sudah" },
+        { hanzi: "还", pinyin: "hái", arti: "masih (belum) - dalam '还没...呢'" },
+        { hanzi: "就", pinyin: "jiù", arti: "maka / segera / tepat" },
+        { hanzi: "也", pinyin: "yě", arti: "juga" },
+        { hanzi: "都", pinyin: "dōu", arti: "semuanya" },
+        { hanzi: "很", pinyin: "hěn", arti: "sangat" },
+        { hanzi: "太", pinyin: "tài", arti: "terlalu" },
+        { hanzi: "真", pinyin: "zhēn", arti: "sungguh" },
+        { hanzi: "有时", pinyin: "yǒushí", arti: "kadang-kadang" },
+        { hanzi: "一下", pinyin: "yīxià", arti: "sebentar (menunjukkan durasi singkat)" },
+        // Preposisi & Konjungsi
+        { hanzi: "给", pinyin: "gěi", arti: "kepada / untuk" },
+        { hanzi: "跟", pinyin: "gēn", arti: "dengan / bersama" },
+        { hanzi: "在", pinyin: "zài", arti: "di / sedang" },
+        { hanzi: "从", pinyin: "cóng", arti: "dari" },
+        { hanzi: "到", pinyin: "dào", arti: "sampai / ke" },
+        { hanzi: "和", pinyin: "hé", arti: "dan" },
+        { hanzi: "因为", pinyin: "yīnwèi", arti: "karena" },
+        { hanzi: "所以", pinyin: "suǒyǐ", arti: "jadi" },
+        // Kata Tanya
+        { hanzi: "什么", pinyin: "shénme", arti: "apa" },
+        { hanzi: "哪儿", pinyin: "nǎr", arti: "di mana" },
+        { hanzi: "哪里", pinyin: "nǎlǐ", arti: "di mana" },
+        { hanzi: "谁", pinyin: "shéi", arti: "siapa" },
+        { hanzi: "怎么", pinyin: "zěnme", arti: "bagaimana (cara)" },
+        { hanzi: "怎么样", pinyin: "zěnmeyàng", arti: "bagaimana (keadaan)" },
+        { hanzi: "多少", pinyin: "duōshao", arti: "berapa (jumlah)" },
+        { hanzi: "几", pinyin: "jǐ", arti: "berapa (angka kecil)" },
+        { hanzi: "哪个", pinyin: "nǎge", arti: "yang mana" },
+        { hanzi: "为什么", pinyin: "wèishénme", arti: "mengapa" },
+        // Pola Tata Bahasa
+        { hanzi: "Verba + 结果补语 (好/完/懂/见/到/对/会/住)", pinyin: "V + result complement", arti: "Menunjukkan hasil dari suatu aksi" },
+        { hanzi: "Verba + 没 + Verba + 结果补语", pinyin: "V + méi + V + result", arti: "Bentuk tanya dengan hasil" },
+        { hanzi: "A (一) A (monosilabis)", pinyin: "A (yī) A", arti: "Melakukan aksi sebentar / santai" },
+        { hanzi: "ABAB (disilabis)", pinyin: "ABAB", arti: "Melakukan aksi sebentar / santai" },
+        { hanzi: "AAB (kata kerja separable)", pinyin: "AAB", arti: "Melakukan aksi sebentar / santai" },
+        { hanzi: "A 了 A (monosilabis, sudah terjadi)", pinyin: "A le A", arti: "Sudah melakukan aksi sebentar" },
+        { hanzi: "A 了 AB (kata kerja separable, sudah terjadi)", pinyin: "A le AB", arti: "Sudah melakukan aksi sebentar" },
+        { hanzi: "还没 + Verba + (结果补语) + 呢", pinyin: "hái méi + V + (result) + ne", arti: "Belum ... (penekanan)" },
+        // Frasa & Ungkapan
+        { hanzi: "今天回来这么晚啊！", pinyin: "jīntiān huílái zhème wǎn a!", arti: "Pulang sangat terlambat hari ini!" },
+        { hanzi: "工作太多了", pinyin: "gōngzuò tài duō le", arti: "Pekerjaan terlalu banyak." },
+        { hanzi: "下班的时候没做完", pinyin: "xiàbān de shíhou méi zuòwán", arti: "Waktu pulang kerja belum selesai." },
+        { hanzi: "菜都做好了", pinyin: "cài dōu zuò hǎo le", arti: "Makanan sudah siap." },
+        { hanzi: "过来吃饭吧", pinyin: "guòlái chīfàn ba", arti: "Kemarilah makan." },
+        { hanzi: "我想休息一下", pinyin: "wǒ xiǎng xiūxi yīxià", arti: "Saya mau istirahat sebentar." },
+        { hanzi: "喝杯水", pinyin: "hē bēi shuǐ", arti: "Minum segelas air." },
+        { hanzi: "我们找个时间去旅游吧", pinyin: "wǒmen zhǎo ge shíjiān qù lǚyóu ba", arti: "Kita cari waktu untuk pergi wisata." },
+        { hanzi: "我也想跟你一起去旅游", pinyin: "wǒ yě xiǎng gēn nǐ yīqǐ qù lǚyóu", arti: "Saya juga mau pergi wisata bersamamu." },
+        { hanzi: "你想去哪儿？", pinyin: "nǐ xiǎng qù nǎr?", arti: "Kamu mau ke mana?" },
+        { hanzi: "我还没想好", pinyin: "wǒ hái méi xiǎng hǎo", arti: "Saya belum memutuskan." },
+        { hanzi: "那你再想一想", pinyin: "nà nǐ zài xiǎng yī xiǎng", arti: "Kalau begitu pikirkan lagi." },
+        { hanzi: "你想好了，我来买票", pinyin: "nǐ xiǎng hǎo le, wǒ lái mǎi piào", arti: "Kalau sudah yakin, saya yang beli tiket." },
+        { hanzi: "你吃个苹果吧", pinyin: "nǐ chī ge píngguǒ ba", arti: "Makanlah sebuah apel." },
+        { hanzi: "我都洗好了", pinyin: "wǒ dōu xǐ hǎo le", arti: "Semuanya sudah saya cuci." },
+        { hanzi: "在桌子上", pinyin: "zài zhuōzi shang", arti: "Di atas meja." },
+        { hanzi: "你去拿吧", pinyin: "nǐ qù ná ba", arti: "Kamu ambil saja." },
+        { hanzi: "我先去洗洗手", pinyin: "wǒ xiān qù xǐxi shǒu", arti: "Saya pergi cuci tangan dulu." },
+        { hanzi: "我们去西安旅游吧", pinyin: "wǒmen qù Xī'ān lǚyóu ba", arti: "Kita pergi wisata ke Xi'an." },
+        { hanzi: "我看了看网上的介绍", pinyin: "wǒ kàn le kàn wǎngshang de jièshào", arti: "Saya sudah lihat-lihat perkenalan di internet." },
+        { hanzi: "送完孩子回家后", pinyin: "sòngwán háizi huí jiā hòu", arti: "Setelah mengantar anak pulang ke rumah." },
+        { hanzi: "让他回去上班", pinyin: "ràng tā huíqù shàngbān", arti: "Menyuruhnya kembali bekerja." },
+        { hanzi: "他每天都很累", pinyin: "tā měi tiān dōu hěn lèi", arti: "Dia setiap hari sangat lelah." },
+        { hanzi: "真想让他休息休息", pinyin: "zhēn xiǎng ràng tā xiūxi xiūxi", arti: "Sungguh ingin dia istirahat." }
     ];
     const TOTAL_VOCAB = vocabulary.length;
 
-    // ========== FLASHCARD DENGAN CHECKLIST ==========
+    // ========== FLASHCARD ==========
     let currentDisplayList = [...vocabulary];
     let currentFlashIndex = 0;
     let isFlipped = false;
@@ -446,7 +510,7 @@
     function showAllFlash() { currentDisplayList = [...vocabulary]; currentFlashIndex=0; isFlipped=false; renderFlashcard(); }
     function shuffleFlash() { currentDisplayList = shuffleArray([...currentDisplayList]); currentFlashIndex=0; isFlipped=false; renderFlashcard(); }
 
-    // ========== KUIS DENGAN TIMER, SUARA, ULANG SALAH ==========
+    // ========== KUIS ==========
     let audioCtx = null;
     function initAudio() { if(!audioCtx) audioCtx = new (window.AudioContext||window.webkitAudioContext)(); return audioCtx; }
     function playTone(freq, dur, vol=0.2) { let ctx=initAudio(); if(ctx.state==='suspended') ctx.resume().then(()=>_play(ctx,freq,dur,vol)).catch(e=>{}); else _play(ctx,freq,dur,vol); }
